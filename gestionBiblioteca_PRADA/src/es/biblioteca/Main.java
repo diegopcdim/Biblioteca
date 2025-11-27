@@ -27,6 +27,7 @@ public class Main {
 		System.out.println(Utilidades.convertirMayusculas(L1.getTitulo()));
 		System.out.println(Utilidades.esTextoLargo(L1.getTitulo()));
 		System.out.println("El nombre " + U1.getnombre() + " contiene el texto introducido \"os\": " + U1.nombreContiene("os"));
+		System.out.println("---FINALIZANDO PROGRAMAAAA---");
 	}
 
 }
